@@ -1,0 +1,39 @@
+# Licensing — scope-limited grants (2026-12-04)
+
+The following grants apply only to original contributions for which Science Communication Design Laboratory, Kagawa University holds the necessary rights. Third-party components, assets, data, references, fonts, user content and service terms are expressly outside these grants, even if embedded in index.html or distributed in the same repository.
+
+## Original source code
+
+MIT License
+
+Copyright (c) 2026 Science Communication Design Laboratory, Kagawa University
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## Original educational materials
+
+Original documentation, explanatory text and illustrations for which the Laboratory holds the necessary rights, and which are not otherwise marked, are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Attribution: Science Communication Design Laboratory, Kagawa University.
+
+## Project-specific exclusions
+
+Kagawa Prefecture datasets, e-Stat, MLIT national land data, frogcat/japan-small-area geometry, municipal office source information, Three.js, external QR service, and source-derived data files are excluded. The original aggregation/visualization code is distinct from the input datasets, modeled outputs and their applicable reuse conditions.
+
+This is not a blanket grant covering every file or the entire application. Unverified material is not licensed by this notice. Separate third-party terms and attribution requirements continue to apply.
